@@ -1,4 +1,4 @@
-const CACHE = 'galeria-acp-b4469fc4cc';
+const CACHE = 'galeria-acp-4b8c9802b2';
 const BASE = ['./', './manifest.json', './icone-192.png', './icone-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(BASE.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())));
